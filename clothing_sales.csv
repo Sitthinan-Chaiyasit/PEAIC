@@ -1,0 +1,21 @@
+sale_date,product_type,location,amount_sold,product_cost,profit
+2024-01-01,Shirt,Bangkok,150,250,15000
+2024-01-05,Pants,Chiang Mai,80,500,16000
+2024-01-10,Shoes,Phuket,120,800,19200
+2024-01-15,Jacket,Bangkok,40,1200,12800
+2024-01-20,Hat,Chiang Mai,200,100,8000
+2024-02-01,Shirt,Phuket,180,250,18000
+2024-02-05,Pants,Bangkok,95,500,19000
+2024-02-10,Shoes,Chiang Mai,110,800,17600
+2024-02-15,Jacket,Phuket,55,1200,18700
+2024-02-20,Hat,Bangkok,220,100,9200
+2024-03-01,Shirt,Chiang Mai,165,250,16250
+2024-03-05,Pants,Phuket,75,500,15000
+2024-03-10,Shoes,Bangkok,140,800,22400
+2024-03-15,Jacket,Chiang Mai,50,1200,17000
+2024-03-20,Hat,Phuket,210,100,8800
+2024-04-01,Shirt,Bangkok,155,250,15250
+2024-04-05,Pants,Chiang Mai,88,500,17600
+2024-04-10,Shoes,Phuket,125,800,20000
+2024-04-15,Jacket,Bangkok,48,1200,16320
+2024-04-20,Hat,Chiang Mai,230,100,9700

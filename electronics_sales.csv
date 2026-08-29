@@ -1,0 +1,16 @@
+date,product_name,category,quantity,unit_price,total_revenue,cost_price
+2024-01-10,Apple iPhone 13,Electronics,15,25000,375000,180000
+2024-01-15,Samsung Galaxy S21,Electronics,12,22000,264000,150000
+2024-01-20,Sony WH-1000XM4,Accessories,25,3500,87500,52500
+2024-02-05,Dell Laptop XPS 13,Electronics,8,45000,360000,280000
+2024-02-10,Google Pixel 6,Electronics,20,18000,360000,140000
+2024-02-18,iPad Air,Electronics,10,35000,350000,245000
+2024-03-01,AirPods Pro,Accessories,30,7500,225000,112500
+2024-03-10,Samsung TV 55,Electronics,5,18000,90000,108000
+2024-03-20,Logitech Keyboard,Accessories,40,2500,100000,60000
+2024-04-01,MacBook Pro,Electronics,6,65000,390000,455000
+2024-04-15,Nintendo Switch,Gaming,18,9000,162000,108000
+2024-04-25,GoPro Hero 10,Electronics,12,15000,180000,108000
+2024-05-05,Beats Studio,Accessories,22,4500,99000,54000
+2024-05-15,Canon EOS R5,Electronics,3,180000,540000,360000
+2024-05-25,DJI Air 2S,Electronics,8,42000,336000,252000
